@@ -1,0 +1,66 @@
+/* Reset básico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estrutura da página */
+html, body{
+    height: 100%;
+}
+
+body{
+    background-color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(..//img/imagem\ index.jpg);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Faz o conteúdo crescer e empurrar o rodapé */
+.container{
+    flex: 1;
+}
+
+/* Navbar */
+.navbar-brand{
+    font-weight: bold;
+    font-size: 22px;
+}
+
+/* Banner */
+.container .p-5{
+    background: linear-gradient(135deg, #0d6efd, #0a58ca);
+    color: white;
+}
+
+h2{
+    color: white;
+}
+/* Cards */
+.card{
+    transition: transform 0.3s;
+    border-radius: 10px;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+.card img{
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Preço */
+.card-text{
+    font-weight: bold;
+    color: #198754;
+}
+
+/* Rodapé */
+footer{
+    margin-top: auto;
+    color: white;
+}
